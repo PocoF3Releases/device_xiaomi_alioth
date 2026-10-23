@@ -23,7 +23,12 @@ TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
 # Camera
+PRODUCT_PACKAGES += \
+    libpiex_shim
+
+# Display Config
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/display/display_id_4630946736638489729.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946736638489729.xml
 
 PRODUCT_PACKAGES += \
     libpiex_shim

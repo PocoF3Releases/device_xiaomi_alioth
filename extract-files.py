@@ -17,6 +17,10 @@ from extract_utils.main import (
 )
 
 blob_fixups: blob_fixups_user_type = {
+    # The kernel exposes the thermal HBM guard on the primary DSI device.
+    'vendor/etc/thermald-devices.conf': blob_fixup()
+        .regex_replace('/sys/class/drm/card0-DSI-1/thermal_hbm_disabled',
+                       '/sys/devices/platform/soc/soc:qcom,dsi-display-primary/thermal_hbm_disabled'),
     'vendor/etc/init/init.batterysecret.rc': blob_fixup()
         .regex_replace('.*seclabel u:r:batterysecret:s0\n', ''),
     'vendor/etc/libnfc-nci.conf': blob_fixup()
