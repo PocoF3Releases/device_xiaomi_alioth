@@ -44,6 +44,10 @@ $(call soong_config_set,xiaomi_kona,variant_lib,//$(LOCAL_PATH):libvariant_xiaom
 # Miui Camera
 include device/xiaomi/camera/miuicamera.mk
 
+# Miui Camera STLicense
+PRODUCT_PACKAGES += \
+    alioth_camera_st_license
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworkResOverlayDevice \
