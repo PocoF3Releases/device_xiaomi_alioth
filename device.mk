@@ -7,6 +7,9 @@
 # A/B
 TARGET_IS_VAB := true
 
+# Alioth uses the AW8697 legacy input-effect ABI.
+TARGET_USES_AW8697_VIBRATOR := true
+
 # Inherit from sm8250-common
 $(call inherit-product, device/xiaomi/sm8250-common/kona.mk)
 
@@ -44,6 +47,7 @@ include device/xiaomi/camera/miuicamera.mk
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworkResOverlayDevice \
+    FrameworkResOverlayDeviceHaptics \
     LineageSettingsOverlayDevice \
     LineageSystemUIOverlayDevice \
 
