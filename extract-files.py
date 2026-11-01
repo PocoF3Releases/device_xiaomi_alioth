@@ -4,6 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+from aw8697_waveform_fixup import fixup_aw8697_waveform
 from mius_poll_fixup import fixup_mius_poll_timeout
 from extract_utils.fixups_blob import (
     blob_fixup,
@@ -22,6 +23,11 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/thermald-devices.conf': blob_fixup()
         .regex_replace('/sys/class/drm/card0-DSI-1/thermal_hbm_disabled',
                        '/sys/devices/platform/soc/soc:qcom,dsi-display-primary/thermal_hbm_disabled'),
+    (
+        'vendor/etc/vibrator/primitive_effect_1.bin',
+        'vendor/etc/vibrator/primitive_effect_2.bin',
+        'vendor/etc/vibrator/primitive_effect_7.bin',
+    ): blob_fixup().call(fixup_aw8697_waveform, need_tmp_dir=False),
     'vendor/lib64/sensors.mius.proximity.so': blob_fixup()
         .call(fixup_mius_poll_timeout, need_tmp_dir=False),
     # restrict_chg is owned by init.xiaomi.rc, not the stock charging helper.
