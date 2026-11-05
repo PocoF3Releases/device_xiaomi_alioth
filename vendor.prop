@@ -1,4 +1,5 @@
 # Audio
+persist.vendor.audio_hal.dsp_bit_width_enforce_mode=24
 persist.vendor.audio.delta.refresh=true
 persist.vendor.audio.misound.disable=true
 ro.audio.monitorRotation=true
@@ -31,9 +32,6 @@ ro.vendor.audio.zoom.type=1
 vendor.audio.adm.buffering.ms=2
 vendor.audio.offload.buffer.size.kb=256
 vendor.audio_hal.period_multiplier=2
-
-# Audio hardware
-ro.hardware.audio.primary=alioth
 
 # Display
 ro.vendor.display.paneltype=2
