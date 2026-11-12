@@ -4,8 +4,12 @@ persist.vendor.audio.delta.refresh=true
 persist.vendor.audio.misound.disable=true
 ro.audio.monitorRotation=true
 ro.vendor.audio.enhance.support=false
+# Legacy MiSound headphone 3D (bit 1); leave unrelated stock feature bits unset.
+ro.vendor.audio.feature.spatial=2
 ro.vendor.audio.gain.support=true
 ro.vendor.audio.karaok.support=true
+ro.vendor.audio.misound.bluetooth.enable=true
+ro.vendor.audio.misound.preserve_on_move=true
 ro.vendor.audio.ns.support=false
 ro.vendor.audio.sfx.audiovisual=false
 ro.vendor.audio.soundtrigger.appdefine.cnn.level=35
@@ -33,6 +37,11 @@ vendor.audio.adm.buffering.ms=2
 vendor.audio.offload.buffer.size.kb=256
 vendor.audio_hal.period_multiplier=2
 
+# Dolby: stock portrait/landscape speaker IDs exist in dax-default.xml.
+# These are endpoint tunings, not Android platform spatial audio.
+ro.vendor.audio.dolby.speaker_tuning.support=true
+ro.vendor.audio.dolby.spatializer.support=false
+
 # Display
 ro.vendor.display.paneltype=2
 vendor.display.defer_fps_frame_count=2
@@ -56,3 +65,6 @@ debug.sf.early.app.duration.120=11666666
 debug.sf.earlyGl.app.duration.120=11666666
 debug.sf.early.sf.duration.120=12333333
 debug.sf.earlyGl.sf.duration.120=12333333
+
+# Native Qualcomm game-audio protocol (not MediaTek FPSOP).
+ro.vendor.audio.game.effect.backend=qcom-qdsp
