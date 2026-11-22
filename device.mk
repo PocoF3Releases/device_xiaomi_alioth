@@ -43,10 +43,11 @@ include device/xiaomi/camera/miuicamera.mk
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlayDevice \
     FrameworkResOverlayDevice \
     LineageSettingsOverlayDevice \
     LineageSystemUIOverlayDevice \
+
+# This product includes MiuiCamera, which replaces Aperture.
 # Keep the Lineage Dialer overlay only for the non-GMS communications suite.
 # WITH_GMS_COMMS_SUITE and the WITH_GMS ?= true default are assigned only
 # after this file is evaluated. Every GMS preset ships GoogleDialer, so add
