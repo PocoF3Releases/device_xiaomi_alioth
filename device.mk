@@ -47,12 +47,20 @@ PRODUCT_COPY_FILES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlayDevice \
     FrameworkResOverlayDevice \
-    LineageDialerOverlayDevice \
     LineageSettingsOverlayDevice \
     LineageSystemUIOverlayDevice \
     SystemUIOverlayDevice
+
+# This product includes MiuiCamera, which replaces Aperture.
+# Keep the Lineage Dialer overlay only for the non-GMS communications suite.
+# WITH_GMS_COMMS_SUITE and the WITH_GMS ?= true default are assigned only
+# after this file is evaluated. Every GMS preset ships GoogleDialer, so add
+# the overlay only when WITH_GMS is explicitly set to a non-true value.
+ifneq ($(filter-out true,$(WITH_GMS)),)
+PRODUCT_PACKAGES += \
+    LineageDialerOverlayDevice
+endif
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 30
