@@ -54,6 +54,8 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayDeviceHaptics \
     LineageSettingsOverlayDevice \
     LineageSystemUIOverlayDevice \
+    SystemUIOverlayDevice \
+    XiaomiPartsOverlayDevice
 
 # This product includes MiuiCamera, which replaces Aperture.
 # Keep the Lineage Dialer overlay only for the non-GMS communications suite.
