@@ -50,7 +50,7 @@ def strcoll_extract_utils(string1: str, string2: str) -> int:
 
 for file in FILES:
     if not file.is_file():
-        print(f"File {str(file)} not found")
+        print(f"File {file!s} not found")
         continue
 
     with open(file, 'r') as f:
