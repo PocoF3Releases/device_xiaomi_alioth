@@ -23,6 +23,7 @@
         <timing>
         </timing>
         <allowInLowPowerMode>true</allowInLowPowerMode>
+        <minimumHdrPercentOfScreen>0.5</minimumHdrPercentOfScreen>
         <sdrHdrRatioMap>
             <point>
                 <sdrNits>2.0</sdrNits>
