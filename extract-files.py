@@ -19,6 +19,7 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 from mius_poll_fixup import fixup_mius_poll_timeout
+from thermal_game_fixup import fixup_thermal_game
 
 blob_fixups: blob_fixups_user_type = {
     (
@@ -32,6 +33,10 @@ blob_fixups: blob_fixups_user_type = {
         .call(fixup_camera_session_streams, need_tmp_dir=False),
     'vendor/lib64/hw/com.qti.chi.override.so': blob_fixup()
         .call(fixup_sat_buffers, need_tmp_dir=False),
+    (
+        'vendor/etc/thermal-india-mgame.conf',
+        'vendor/etc/thermal-mgame.conf',
+    ): blob_fixup().call(fixup_thermal_game, need_tmp_dir=False),
     # The kernel exposes the thermal HBM guard on the primary DSI device.
     'vendor/etc/thermald-devices.conf': blob_fixup()
         .regex_replace('/sys/class/drm/card0-DSI-1/thermal_hbm_disabled',

@@ -9,6 +9,7 @@ The settings that make Android fit one phone: `alioth`, sold as POCO F3, Redmi K
 - **Xiaomi Camera is included.** The tree adds our [camera package](https://github.com/PocoF3Releases/device_xiaomi_camera) and fixes the buffer sizes of each lens for 4K stabilization. A camera request without an input stream returns an error instead of crashing the camera service.
 - **Sound from the stock software.** Xiaomi's audio files, the Dolby speaker tuning for portrait and landscape, and MiSound headphone choices that match the factory calibration.
 - **Better vibration.** The AW8697 motor driver plays Xiaomi's own short effects. Keyboard vibration follows the touch strength you set.
+- **Longer full speed in games.** The Gaming thermal profile no longer limits the processor while the phone is cool.
 - **Screen recording at up to 60 fps**, with blur turned off while recording.
 - **More honest battery numbers.** The charging current has the sign Android expects, and mobile data and the fastest processor core count in battery usage.
 - **Quieter proximity sensor.** Its driver library waits again after an idle timeout instead of reporting an error.
