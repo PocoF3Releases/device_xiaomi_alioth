@@ -46,6 +46,9 @@ ro.vendor.audio.dolby.spatializer.support=false
 ro.vendor.display.paneltype=2
 vendor.display.defer_fps_frame_count=2
 ro.surface_flinger.set_display_power_timer_ms=1000
+# A mode switch blocks the composer for up to 37 ms, so do not switch between key presses.
+ro.surface_flinger.set_idle_timer_ms=1500
+ro.surface_flinger.set_touch_timer_ms=1500
 ro.surface_flinger.use_content_detection_for_refresh_rate=true
 
 # Fingerprint
