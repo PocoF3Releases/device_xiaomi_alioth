@@ -10,6 +10,7 @@ The settings that make Android fit one phone: `alioth`, sold as POCO F3, Redmi K
 - **Sound from the stock software.** Xiaomi's audio files, the Dolby speaker tuning for portrait and landscape, and MiSound headphone choices that match the factory calibration.
 - **Better vibration.** The AW8697 motor driver plays Xiaomi's own short effects. Keyboard vibration follows the touch strength you set.
 - **Screen recording at up to 60 fps**, with blur turned off while recording.
+- **More honest battery numbers.** The charging current has the sign Android expects, and mobile data and the fastest processor core count in battery usage.
 - **Quieter proximity sensor.** Its driver library waits again after an idle timeout instead of reporting an error.
 
 ## Use it

@@ -176,16 +176,16 @@
         <value>2</value>
     </array>
     <item name="modem.controller.sleep">0</item>
-    <item name="modem.controller.idle">0</item>
-    <item name="modem.controller.rx">0</item>
+    <item name="modem.controller.idle">6</item>
+    <item name="modem.controller.rx">180</item>
     <array name="modem.controller.tx">
-        <value>0</value>
-        <value>0</value>
-        <value>0</value>
-        <value>0</value>
-        <value>0</value>
+        <value>186</value>
+        <value>186</value>
+        <value>186</value>
+        <value>186</value>
+        <value>186</value>
     </array>
-    <item name="modem.controller.voltage">0</item>
+    <item name="modem.controller.voltage">3700</item>
     <array name="gps.signalqualitybased">
         <value>0</value>
         <value>0</value>
