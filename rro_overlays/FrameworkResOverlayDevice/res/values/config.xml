@@ -64,11 +64,11 @@
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
     <!-- K11A changes low-brightness luminance between 60 and 120 Hz. The stock
-         Smart FPS cutoff maps to about 55 on Android's legacy brightness scale.
+         Smart FPS cutoff, 876 of 8191, is about 28 on Android's legacy brightness scale.
          Keep adaptive operation at 120 Hz below it, independently of ambient
          light; explicit 60 Hz caps and power/thermal constraints still apply. -->
     <integer-array name="config_brightnessThresholdsOfPeakRefreshRate" translatable="false">
-        <item>55</item>
+        <item>28</item>
     </integer-array>
     <integer-array name="config_ambientThresholdsOfPeakRefreshRate" translatable="false">
         <item>-1</item>
@@ -423,6 +423,13 @@
     <!-- Minimum screen brightness allowed by the power manager. -->
     <integer name="config_screenBrightnessDim">6</integer>
 
+    <!-- The same on the float scale. The upper half of it is high brightness mode. -->
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.00196</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.2</item>
+    <item name="config_screenBrightnessDimFloat" format="float" type="dimen">0.025</item>
+    <item name="config_screenBrightnessMinimumDimAmountFloat" format="float" type="dimen">0.02</item>
+
     <!-- The bounding path of the cutout region of the main built-in display.
          Must either be empty if there is no cutout region, or a string that is parsable by
          {@link android.util.PathParser}.
@@ -471,6 +478,4 @@
 
     <!-- If true, the display will be shifted around in ambient mode. -->
     <bool name="config_enableBurnInProtection">true</bool>
-    <!-- Alioth display config uses zero timing and vendor-managed HBM limits. -->
-    <bool name="config_allowHbmWithoutTimeLimit">true</bool>
 </resources>
