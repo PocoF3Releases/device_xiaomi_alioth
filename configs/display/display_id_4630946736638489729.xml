@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 
 <displayConfiguration>
+    <!-- Stock mapping. The kernel uses the upper half for high brightness mode. -->
     <screenBrightnessMap>
         <point>
             <value>0.000732601</value>
@@ -20,7 +21,12 @@
     <highBrightnessMode enabled="true">
         <transitionPoint>0.4998779</transitionPoint>
         <minimumLux>6001</minimumLux>
+        <!-- No limit in practice, the thermal daemon takes care of it. A window of
+             zero would let the brightness slider reach this mode without sunlight. -->
         <timing>
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>86400</timeMaxSecs>
+            <timeMinSecs>1</timeMinSecs>
         </timing>
         <allowInLowPowerMode>true</allowInLowPowerMode>
         <minimumHdrPercentOfScreen>0.5</minimumHdrPercentOfScreen>
