@@ -14,10 +14,6 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 # The Qualcomm wireless display comes with the vendor files
 TARGET_PROVIDES_WFD := true
 
-# Inherit Camera-related flags
-TARGET_USES_MIUI_CAMERA := true
-TARGET_INCLUDES_MIUI_CAMERA := true
-
 # Inherit from alioth device
 $(call inherit-product, device/xiaomi/alioth/device.mk)
 
