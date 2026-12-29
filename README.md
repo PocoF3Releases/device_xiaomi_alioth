@@ -24,7 +24,14 @@ Run this at the top of your Synkaeon source tree. The folder must not exist yet.
 git clone -b cnb https://github.com/Synkaeon-Devices/device_xiaomi_alioth device/xiaomi/alioth
 ```
 
-This tree does not build alone. It needs the common tree, both vendor trees, the kernel, the camera sources and `hardware/xiaomi`. [All repositories and steps](https://github.com/PocoF3Releases)
+The other repositories are listed in [`synkaeon.dependencies`](synkaeon.dependencies). The Synkaeon build tools fetch them when you select the phone:
+
+```sh
+source build/envsetup.sh
+breakfast alioth user
+```
+
+Everything in that list is for this phone. The ROM's own repositories stay as Synkaeon has them. [Optional ROM changes and all steps](https://github.com/PocoF3Releases)
 
 ## What is in it
 

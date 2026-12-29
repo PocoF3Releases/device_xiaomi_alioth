@@ -1,0 +1,58 @@
+[
+  {
+    "repository": "device_xiaomi_sm8250-common-alioth",
+    "target_path": "device/xiaomi/sm8250-common",
+    "branch": "cnb"
+  },
+  {
+    "repository": "kernel_xiaomi_sm8250-alioth",
+    "target_path": "kernel/xiaomi/sm8250",
+    "branch": "cnb"
+  },
+  {
+    "repository": "vendor_xiaomi_alioth",
+    "target_path": "vendor/xiaomi/alioth",
+    "branch": "cnb"
+  },
+  {
+    "repository": "vendor_xiaomi_sm8250-common-alioth",
+    "target_path": "vendor/xiaomi/sm8250-common",
+    "branch": "cnb"
+  },
+  {
+    "repository": "PocoF3Releases/device_xiaomi_camera",
+    "target_path": "device/xiaomi/camera",
+    "remote": "github-non-los",
+    "branch": "aosp-17"
+  },
+  {
+    "repository": "johnmart19/vendor_xiaomi_camera",
+    "target_path": "vendor/xiaomi/camera",
+    "remote": "gitlab",
+    "branch": "aosp-17"
+  },
+  {
+    "repository": "PocoF3Releases/hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "remote": "github-non-los",
+    "branch": "aosp-17"
+  },
+  {
+    "repository": "PocoF3Releases/hardware_qcom-caf_sm8250_audio",
+    "target_path": "hardware/qcom-caf/sm8250-xiaomi/audio",
+    "remote": "github-non-los",
+    "branch": "aosp-17"
+  },
+  {
+    "repository": "PocoF3Releases/hardware_qcom-caf_sm8250_display",
+    "target_path": "hardware/qcom-caf/sm8250-xiaomi/display",
+    "remote": "github-non-los",
+    "branch": "aosp-17"
+  },
+  {
+    "repository": "PocoF3Releases/hardware_qcom-caf_sm8250_media",
+    "target_path": "hardware/qcom-caf/sm8250-xiaomi/media",
+    "remote": "github-non-los",
+    "branch": "aosp-17"
+  }
+]
