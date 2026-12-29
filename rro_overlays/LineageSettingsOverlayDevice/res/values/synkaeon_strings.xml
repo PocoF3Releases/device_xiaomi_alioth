@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+
+    <!-- Maintainer in About phone, used when Synkaeon's OTA file has none -->
+    <string name="build_maintainer_summary" translatable="false">johnmart19</string>
+
+    <string name="build_maintainer_donate_url" translatable="false">https://www.paypal.com/donate/?hosted_button_id=Z9M7JRG2G83R8</string>
+</resources>
