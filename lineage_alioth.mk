@@ -17,6 +17,9 @@ TARGET_PROVIDES_WFD := true
 # Inherit from alioth device
 $(call inherit-product, device/xiaomi/alioth/device.mk)
 
+# Official Synkaeon build
+SYNK_BUILD_TYPE := Official
+
 PRODUCT_NAME := lineage_alioth
 PRODUCT_DEVICE := alioth
 PRODUCT_MANUFACTURER := Xiaomi
